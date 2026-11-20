@@ -12,19 +12,19 @@
 
 
 .material-symbols-outlined {
-  font-family: 'Material Symbols Outlined';
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px;
-  display: inline-block;
-  line-height: 1;
-  text-transform: none;
-  letter-spacing: normal;
-  white-space: nowrap;
-  direction: ltr;
-  font-feature-settings: 'liga';
-  -webkit-font-feature-settings: 'liga';
-  -webkit-font-smoothing: antialiased;
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    white-space: nowrap;
+    direction: ltr;
+    font-feature-settings: 'liga';
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
 }
 
 
@@ -137,6 +137,7 @@ section {
 .benefits-list li {
     margin-bottom: 10px;
 }
+
 /* Price styling */
 .card-price {
     font-size: 16px;
@@ -161,6 +162,7 @@ section {
 .buy-button:hover {
     background-color: rosybrown;
 }
+
 /* Footer Styles */
 .site-footer {
     background-color: black;
@@ -179,6 +181,68 @@ section {
     text-decoration: underline;
 }
 
+#exam-exercise-01 {
+    width: 100%;
+    padding: 2rem;
+}
+
+#exam-exercise-01 h2 {
+    width: 100%;
+    margin: 2rem 0;
+}
+
+#exam-articles {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.exam-box {
+    background-color: aqua;
+
+    text-align: left;
+    list-style-position: inside;
+    padding: 1rem;
+}
+
+#exam-design {
+    width: calc((100% - 20px) / 2);
+}
+
+#exam-photography {
+    width: calc((100% - 20px) / 2);
+    padding: 0;
+    border: 1px solid black;
+}
+
+#exam-video {
+    width: calc((100% - 40px) / 3);
+}
+
+#exam-audio {
+    width: calc((100% - 40px) / 3);
+}
+
+#exam-web {
+    width: calc((100% - 40px) / 3);
+}
+
+#exam-image-container {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+#exam-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
 /* Tablet: más pequeño de 992px */
 /* Debes tener en cuenta los estilos añadidos para PC anteriormente */
 @media screen and (max-width: 992px) {
@@ -195,6 +259,23 @@ section {
         border: 2px solid black;
     }
 
+    .exam-box {
+        background-color: lightcoral;
+    }
+
+    #exam-design {
+        width: 100%;
+    }
+
+    #exam-photography,
+    #exam-video,
+    #exam-audio,
+    #exam-web {
+        width: calc((100% - 20px) / 2);
+    }
+
+
+
 }
 
 /* Móvil: más pequeño de 768px */
@@ -207,5 +288,16 @@ section {
 
     #top-paragraph {
         margin: 50px 100px;
+    }
+
+    .exam-box {
+        background-color: lightgreen;
+    }
+
+    #exam-photography,
+    #exam-video,
+    #exam-audio,
+    #exam-web {
+        width: 100%;
     }
 }
