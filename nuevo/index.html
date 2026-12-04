@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Douglass</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div id="header-logo">
+            <img src="img/douglass.png" alt="Logotipo Boutique Douglass">
+        </div>
+        <nav id="header-menu">
+            <a href="#hero-section">Inicio</a>
+            <a href="#gallery-section">Catálogo</a>
+            <a href="#admin-section">Gestión CRUD</a>
+            <a href="#sizes-section">Tallas</a>
+            <a href="#guide-section">Ayuda</a>
+        </nav>
+        <div id="header-icons">
+            <span class="material-symbols-outlined">search</span>
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span class="material-symbols-outlined menu-icon">menu</span>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Section 1: Hero Banner -->
+        <section id="hero-section" class="hero-banner">
+            <div class="hero-content">
+                <h1>Nueva Colección Primavera - Verano 2026</h1>
+                <p>Elegancia y estilo al mejor precio. Descubre nuestros diseños exclusivos pensados para destacar en cada ocasión.</p>
+                <a href="#gallery-section" class="hero-button">Explorar Catálogo</a>
+            </div>
+        </section>
+
+        <!-- Section 2: Product Gallery (Read & Dynamic CRUD Display) -->
+        <section id="gallery-section" class="catalog-section">
+            <h2>Ropa y vestidos low cost online para mujer</h2>
+            <p id="top-paragraph">Descubre en Boutique Douglass una colección de ropa y vestidos para mujer con diseños actuales, tendencias de temporada y novedades para cada ocasión.</p>
+
+            <!-- Dynamic Container where JS will render products -->
+            <div id="product-container" class="clothing-and-dresses-card-container">
+                <!-- Items will be loaded dynamically via JavaScript using JSON data -->
+            </div>
+        </section>
+
+        <!-- Section 3: CRUD Management Section (Create / Update Form) -->
+        <section id="admin-section" class="admin-section">
+            <h2>Gestión de Productos (Panel CRUD)</h2>
+            <p>Añade o modifica un producto del catálogo en formato JSON:</p>
+            
+            <form id="product-form" class="product-form">
+                <input type="hidden" id="product-id">
+                <div class="form-group">
+                    <label for="product-title">Título del Vestido:</label>
+                    <input type="text" id="product-title" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-price">Precio (€):</label>
+                    <input type="number" id="product-price" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-image">Ruta de la Imagen:</label>
+                    <input type="text" id="product-image" value="img/brown-dress.jpg" required>
+                </div>
+                <button type="submit" id="save-button" class="buy-button">Guardar Producto</button>
+            </form>
+        </section>
+
+        <!-- Section 4: Size Guide Table -->
+        <section id="sizes-section" class="table-container">
+            <h2>Guía de Tallas</h2>
+            <p>Consulta las medidas oficiales antes de realizar tu compra:</p>
+            <table class="size-table">
+                <thead>
+                    <tr>
+                        <th>Talla</th>
+                        <th>Pecho (cm)</th>
+                        <th>Cintura (cm)</th>
+                        <th>Cadera (cm)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S</td>
+                        <td>85 - 88</td>
+                        <td>65 - 68</td>
+                        <td>92 - 95</td>
+                    </tr>
+                    <tr>
+                        <td>M</td>
+                        <td>89 - 92</td>
+                        <td>69 - 72</td>
+                        <td>96 - 99</td>
+                    </tr>
+                    <tr>
+                        <td>L</td>
+                        <td>93 - 97</td>
+                        <td>73 - 77</td>
+                        <td>100 - 104</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Section 5: Shopping Steps & Benefits -->
+        <section id="guide-section" class="info-container">
+            <article class="steps-article">
+                <h2>¿Cómo comprar en Boutique Douglass?</h2>
+                <ol class="shopping-list">
+                    <li>Elige tus prendas favoritas de nuestra colección.</li>
+                    <li>Selecciona tu talla consultando la tabla de medidas.</li>
+                    <li>Añade los productos a la cesta de la compra.</li>
+                    <li>Confirma el pedido y recibe el envío en 24h.</li>
+                </ol>
+            </article>
+
+            <aside class="benefits-aside">
+                <h3>Garantías de nuestra tienda</h3>
+                <ul class="benefits-list">
+                    <li>Envíos rápidos gratuitos a toda España.</li>
+                    <li>Devoluciones sin coste durante 14 días.</li>
+                    <li>Pago 100% seguro con tarjeta, PayPal o Bizum.</li>
+                    <li>Atención al cliente personalizada los 7 días.</li>
+                </ul>
+            </aside>
+        </section>
+      
+        
+
+    </main>
+
+    <!-- Main Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Boutique Douglass</h3>
+                <p>Tu tienda online de moda femenina con las últimas tendencias y la mejor calidad.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#hero-section">Inicio</a></li>
+                    <li><a href="#gallery-section">Catálogo</a></li>
+                    <li><a href="#admin-section">Gestión</a></li>
+                    <li><a href="#sizes-section">Guía de Tallas</a></li>
+                    <li><a href="#guide-section">Ayuda</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p><span class="material-symbols-outlined">location_on</span> Calle Gran Vía 45, Madrid</p>
+                <p><span class="material-symbols-outlined">mail</span> info@boutiquedouglass.es</p>
+                <p><span class="material-symbols-outlined">call</span> +34 912 345 678</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Boutique Douglass - Todos los derechos reservados.</p>
+            <p>Inspiración del diseño: <a href="https://dribbble.com/shots/23456789-Fashion-E-commerce-Website" target="_blank">Dribbble Fashion Web</a></p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file with camelCase functions -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
